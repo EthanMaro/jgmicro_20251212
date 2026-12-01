@@ -196,6 +196,13 @@ header { background: var(--bg-medium); padding: 50px 0; text-align: center; bord
     max-width: 100%;
 }
 
+.hero-section .store-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+}
+
 .hero-store-button {
     background: var(--hero-gold);
     color: var(--hero-navy);
@@ -245,7 +252,11 @@ footer a { color: #888; }
         text-align: center;
     }
 
-    .store-buttons {
+    .hero-section .store-buttons {
+        justify-content: center;
+    }
+
+    .apps-section .store-buttons {
         justify-content: flex-start;
         flex-direction: column;
         align-items: flex-start;
