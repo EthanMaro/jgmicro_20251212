@@ -95,6 +95,17 @@ h2 {
 }
 
 /* Store Button */
+.store-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.store-button {
+    white-space: nowrap;
+}
+
 .store-button {
     background: var(--primary-green);
     color: white;
@@ -137,10 +148,11 @@ header { background: var(--bg-medium); padding: 50px 0; text-align: center; bord
     display: flex;
     align-items: center;
     gap: 30px;
-    max-width: 900px;
+    width: 100%;
+    max-width: 960px;
     margin: 0 auto;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: flex-start;
 }
 
 .hero-icon {
@@ -152,7 +164,7 @@ header { background: var(--bg-medium); padding: 50px 0; text-align: center; bord
 }
 
 .hero-info {
-    flex: 1;
+    flex: 1 1 560px;
     min-width: 280px;
     text-align: left;
 }
@@ -181,12 +193,15 @@ header { background: var(--bg-medium); padding: 50px 0; text-align: center; bord
     color: var(--text-medium);
     font-size: 0.95em;
     margin-bottom: 18px;
-    max-width: 560px;
+    max-width: 100%;
 }
 
 .hero-store-button {
     background: var(--hero-gold);
     color: var(--hero-navy);
+    padding: 8px 10px;
+    font-size: 0.82em;
+    white-space: nowrap;
 }
 
 .hero-store-button:hover {
@@ -207,16 +222,30 @@ footer a { color: #888; }
     .two-column-layout { flex-direction: column; }
     .column { width: 100%; }
 
+    .hero-section {
+        padding: 28px 0;
+    }
+
     .hero-card {
         flex-direction: column;
+        align-items: center;
+        justify-content: center;
         text-align: center;
+        gap: 16px;
     }
 
     .hero-info {
+        flex: 0 1 auto;
+        min-width: 0;
+        width: 100%;
         text-align: center;
     }
 
     .hero-title {
         text-align: center;
+    }
+
+    .store-buttons {
+        justify-content: center;
     }
 }
